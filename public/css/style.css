@@ -1,0 +1,35 @@
+body {
+	background: oklch(0.1368 0.0099 82);
+}
+
+
+/* Navigation bar */
+nav.nav-bar {
+	backdrop-filter: blur(0.5rem);
+	width: 100vw;
+	height: 3.5rem;
+	position: fixed;
+	top: 0;
+	left: 0;
+	right: 0;
+
+	& .nav-bar__container {
+		width: calc(100vw - 8vw);
+		height: inherit;
+		margin: 0 auto;
+		display: flex;
+		align-items: center;
+
+		& .navigator-link {
+			font-size: clamp(0.875rem, 4vw, 1.125rem);
+			color: oklch(0.9533 0.0123 181.59);
+			text-decoration: none;
+			width: 5.25rem;
+			height: inherit;
+			display: flex;
+			justify-content: center;
+			align-items: center;
+		}
+	}
+}
+/* Navigation bar */
